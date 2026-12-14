@@ -196,7 +196,7 @@ Web platforms and mobile apps built with Laravel, Flutter, PHP, Python and moder
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rhythmhere&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity"/>
+<img src="https://ghchart.rshah.org/7C3AED/rhythmhere" width="90%" alt="Contribution activity"/>
 
 </div>
 
