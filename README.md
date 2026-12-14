@@ -1,79 +1,225 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Rhythm%20Bhattarai&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Building%20the%20Future%2C%20One%20Line%20at%20a%20Time&descAlignY=58&descSize=16&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090b,40:312e81,100:7c3aed&text=RHYTHM%20BHATTARAI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20Builder&descSize=16&descAlignY=58&animation=fadeIn&fontFamily=Fira%20Code" width="100%"/>
 
 <br/>
 
-<img src="https://secure.gravatar.com/avatar/d7e1503106687c9ee617d48336c3f24278f3d9af952a86995a15b622b8559af7?s=160" width="120" style="border-radius: 50%;" alt="Rhythm Bhattarai"/>
+<img src="https://secure.gravatar.com/avatar/d7e1503106687c9ee617d48336c3f24278f3d9af952a86995a15b622b8559af7?s=300" width="150" alt="Rhythm Bhattarai"/>
+
+<br/><br/>
+
+<a href="https://rhythmbhattarai.com.np"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/rhythmishere/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:rhythmbhattari90@gmail.com"><img src="https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+<a href="https://github.com/rhythmhere"><img src="https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.youtube.com/@Richardeyy"><img src="https://img.shields.io/badge/YOUTUBE-18181B?style=for-the-badge&logo=youtube&logoColor=red" alt="YouTube"/></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=true&width=650&height=35&lines=Building+things+that+actually+work.;Turning+ideas+into+production-ready+software.;Exploring+the+intersection+of+AI+%26+Cybersecurity.;Web.+Mobile.+AI.+Systems.;Curiosity+is+my+favorite+programming+language" alt="Typing animation"/>
+
+</div>
+
+---
+
+## `$ whoami`
+
+```python
+class RhythmBhattarai:
+    def __init__(self):
+        self.name = "Rhythm Bhattarai"
+        self.role = "Co-Founder & CEO @ VeilScan"
+        self.location = "Kathmandu, Nepal 🇳🇵"
+        self.languages = ["Python", "PHP", "JavaScript", "Dart"]
+        self.interests = [
+            "Artificial Intelligence",
+            "Cybersecurity",
+            "Full-Stack Engineering",
+            "Mobile Development",
+            "Local LLMs & AI Agents",
+        ]
+
+    def currently_building(self):
+        return [
+            "VeilScan: AI-powered attack surface management",
+            "AI agents and automation tools",
+            "Web & mobile platforms",
+            "Experimental developer tools",
+        ]
+
+    def philosophy(self):
+        return "Understand deeply. Build relentlessly. Improve constantly."
+
+
+me = RhythmBhattarai()
+```
+
+I'm a developer and founder building software beyond the conventional boundaries of web and mobile development.
+
+I work across the stack, from designing interfaces and building APIs to shipping mobile apps and experimenting with AI systems. I have shipped 9+ production apps across fintech, edtech, and logistics, and I enjoy breaking complicated problems into small pieces and turning ideas into working products.
+
+**I don't just want to use technology. I want to understand it, experiment with it, and build with it.**
+
+---
+
+## `$ ls ~/expertise`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 AI & Intelligent Systems
+
+- LLM integration & orchestration
+- AI agents and automation
+- Local LLM experimentation
+- Python-based AI applications
+- AI-powered developer tools
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ Cybersecurity & Systems
+
+- Attack surface monitoring
+- Security automation
+- Vulnerability assessment
+- Defensive security engineering
+- Runtime isolation experimentation
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Full-Stack Engineering
+
+- Laravel & PHP development
+- REST API architecture
+- MySQL & PostgreSQL
+- Backend architecture
+- Responsive web applications
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 Mobile Development
+
+- Flutter & Dart
+- Android application development
+- API integration
+- Cross-platform applications
+- UI/UX implementation
+
+</td>
+</tr>
+</table>
+
+---
+
+## `$ tech-stack --all`
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,php,js,dart,html,css,bash&theme=dark" alt="Languages"/>
+
+**Frameworks & Libraries**
+
+<img src="https://skillicons.dev/icons?i=laravel,flutter,fastapi,tailwind,bootstrap&theme=dark" alt="Frameworks"/>
+
+**Databases & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,sqlite,docker,linux,nginx&theme=dark" alt="Databases and infrastructure"/>
+
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman&theme=dark" alt="Tools"/>
+
+</div>
+
+---
+
+## `$ cat ~/projects/featured.md`
+
+### 01. VeilScan
+
+<a href="https://veilscan.net"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Explore VeilScan"/></a>
+
+**External Attack Surface Management | AI & Cybersecurity**
+
+An AI-powered security platform that helps organizations understand and monitor their external digital attack surface. I co-founded it and lead it as CEO.
+
+- Automated attack surface discovery
+- Security monitoring and assessment
+- AI-assisted security intelligence
+- Built with Python, FastAPI and PostgreSQL
+
+### 02. CHIMERA
+
+**Experimental AI & Security Engineering**
+
+An ongoing engineering project exploring AI orchestration, defensive automation, and isolated execution environments.
+
+- Multi-provider LLM integration
+- AI agent orchestration
+- Defensive runtime isolation
+- Local inference and automation
+
+### 03. Developer Portfolio
+
+<a href="https://rhythmbhattarai.com.np"><img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-7C3AED?style=flat-square&logo=vercel&logoColor=white" alt="Visit portfolio"/></a>
+
+**Personal Engineering Portfolio**
+
+A collection of my development work, experiments, applications, and technical projects.
+
+### 04. Web & Mobile Applications
+
+**Production-oriented Software Development**
+
+Web platforms and mobile apps built with Laravel, Flutter, PHP, Python and modern APIs.
+
+---
+
+## `$ git stats --global`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rhythmhere&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" alt="GitHub stats"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=rhythmhere&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=F59E0B&currStreakLabel=A78BFA" alt="GitHub streak"/>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=AI+Enthusiast+%F0%9F%A4%96;Full-Stack+Laravel+Developer+%F0%9F%92%BB;Flutter+%26+Mobile+App+Developer+%F0%9F%93%B1;Founder+%40+CodeCrypse+IT+Solutions+%F0%9F%9A%80;Always+building%2C+always+learning+%E2%9C%A8)](https://git.io/typing-svg)
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhythmhere&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=10" alt="Top languages"/>
 
 <br/>
 
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rhythmbhattari90@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rhythmhere)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Richardeyy)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rhythmhere&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## `$ connect --with-me`
 
-- 🔭 Currently working on **AI-powered apps, Flutter projects, and Laravel-based web platforms**
-- 🌱 Exploring **Advanced AI, LLMs, and Mobile App Development**
-- ⚡ Founder of **CodeCrypse IT Solutions LTD** (UK Registered Tech Company)
-- 💬 Ask me about **AI projects, Python, Flutter, Laravel, MySQL, Full-Stack Web Development**
-- 📫 Reach me at **rhythmbhattari90@gmail.com**
-- 🎯 Goal: To build **scalable AI & mobile-first solutions**
-
----
-
-## 🛠️ Languages & Tools
+I'm always open to interesting engineering problems, ambitious projects, and collaboration.
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<a href="https://github.com/rhythmhere"><img src="https://img.shields.io/badge/GitHub-rhythmhere-18181B?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/rhythmishere/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:rhythmbhattari90@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Connect-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+<br/><br/>
+
+**"The best way to predict the future is to build it."**
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=rhythmhere&style=flat-square&color=7C3AED&label=PROFILE+VISITORS" alt="Profile visitors"/>
 
 </div>
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=rhythmhere&show_icons=true&theme=tokyonight&border_color=7c3aed&border_radius=12" height="170"/>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=rhythmhere&theme=tokyonight&border=7c3aed&border_radius=12" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhythmhere&layout=compact&theme=tokyonight&border_color=7c3aed&border_radius=12&langs_count=8"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer&animation=fadeIn" />
-
-![Profile Views](https://komarev.com/ghpvc/?username=rhythmhere&color=7c3aed&style=for-the-badge)
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:7c3aed&height=120&section=footer" width="100%" alt="Footer"/>
